@@ -1,4 +1,4 @@
-Since, [commandline] package does not support async we are abandoning it in favor of a simpler parser. This means we will simplify the arguments in our favor as well.
+Since, [commandline](https://github.com/commandlineparser/commandline) package does not support async we are abandoning it in favor of a simpler parser. This means we will simplify the arguments in our favor as well. We need async currently for `System.Net.Http`.
 
 Simplest format is,
 
