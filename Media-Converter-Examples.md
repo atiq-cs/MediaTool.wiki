@@ -1,4 +1,4 @@
-media tool converter issues (`Stream-Converter.ps1 convert`) bug for bad boys (Bad Boys (1983).BDRip.720p.yst.mkv), it chooses italian sub instead..
+media tool converter issues (`Stream-Converter.ps1 convert`) bug for `Bad Boys (1983).BDRip.720p.yst.mkv`, it chooses italian sub instead..
 
 Here are some example metadata info from 2017-11-11’s conversions,
 
