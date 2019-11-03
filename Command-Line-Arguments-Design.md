@@ -7,7 +7,7 @@ Simplest cmd line is,
 as mentioned in [design wiki](https://github.com/atiq-cs/MediaTool/wiki/Design-Requirements).
 
 **Rename**
-`Rename` is a default action. It is upto the application how `rename` is done whether to apply machine learning or to statically apply patterns to correct the crappy media file names for recognized sources.
+`Rename` is an integrated action (as part of `convert`). It is upto the application how `rename` is done whether to apply machine learning or to statically apply patterns to correct the crappy media file names for recognized sources.
 
 **Accidentally running on large dir**
 It is possible to accidentally call the command on a dir containing large number of files. In most cases, this should be okay since the application sends files to recycle bin once they are processed instead of permanently deleting them. It is a matter of experiment, however, what happens if we delete files that have an accumulating size bigger than what's available for recycle bin. Logically, a pop up should show up asking to permanently delete. Just click "No" in that case if you want to undo them.
