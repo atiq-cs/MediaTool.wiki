@@ -1,3 +1,12 @@
+## TV Shows Examples
+
+    Mr.Robot.S04E08.408.Request.Timeout.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.rar -> S04E08.Request.Timeout.10bit.WEBRip.mp4
+
+    South.Park.S23E05.720p.HDTV.2CH.x265.HEVC-PSA.rar
+    South.Park.S23E07.720p.HDTV.2CH.x265.HEVC-PSA.rar
+    South.Park.S23E08.720p.HDTV.2CH.x265.HEVC-PSA.rar
+
+
 ```
 ----       12/31/2014   1:52 PM      389055025 A.Walk.Among.the.Tombstones.2014.720p.BrRip.psarip.mkv
 -a----        8/25/2018  11:54 AM      903814238 American.Animals.2018.720p.10bit.BluRay.6CH.x265.HEVC-PSA.mkv
