@@ -1,10 +1,27 @@
+To facilitate unit test for media tool rename feature,
+
+after extracting 'rar' mkv has same name, only extension differs.
+
+## Movie Name Examples
+
+    Ad.Astra.2019.720p.10bit.BluRay.6CH.x265.HEVC-PSA.mkv
+    Frozen.2013.720p.10bit.BluRay.6CH.x265.HEVC-PSA.mkv
+    Once.Upon.a.Time.in.Hollywood.2019.720p.10bit.BluRay.6CH.x265.HEVC-PSA.mkv
+
+
 ## TV Shows Examples
 
     Mr.Robot.S04E08.408.Request.Timeout.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.rar -> S04E08.Request.Timeout.10bit.WEBRip.mp4
+    Mr.Robot.S04E10.410.Gone.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.mkv
+
 
     South.Park.S23E05.720p.HDTV.2CH.x265.HEVC-PSA.rar
-    South.Park.S23E07.720p.HDTV.2CH.x265.HEVC-PSA.rar
+    South.Park.S23E07.720p.HDTV.2CH.x265.HEVC-PSA.mkv
     South.Park.S23E08.720p.HDTV.2CH.x265.HEVC-PSA.rar
+
+
+    Doctor Who (2005) Season 1 S01 + Extras (1080p BluRay x265 HEVC 10bit AAC 5.1 Panda)
+     - Doctor Who (2005) - S01E01 - Rose (1080p BluRay x265 Panda).mkv
 
 
 ```
