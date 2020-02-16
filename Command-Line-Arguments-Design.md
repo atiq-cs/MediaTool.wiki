@@ -30,10 +30,12 @@ However, if we want to do something different one of following can be provided a
 **Extract**
 Extract audio or video or subtitle or specified stream. Second argument should specify what to extract. If second argument is `stream index` 3rd argument should be the index of the stream.
 
+_Yet, to decide based on technical depth whether to implement this separately or as in part of `convert`_
+
 **merge**
 Merge audio/video streams to a single file.
 
-** currently working examples **
+**currently working examples**
 
     convert D:\movies simulate
     convert D:\movies
