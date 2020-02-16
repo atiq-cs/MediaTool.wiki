@@ -20,16 +20,23 @@ If you want to simulate please add `--simulate` as last argument. Example,
 ### First argument
 Assumed default action is `convert` which includes following workflow,
 
+ - extract (for non-mega links must verify extracting manually)
  - rename
  - extract subtitle
  - convert
  - create compressed archive
 
-However, if want to do something different one of following can be provided as first argument.
+However, if we want to do something different one of following can be provided as first argument.
 **Extract**
 Extract audio or video or subtitle or specified stream. Second argument should specify what to extract. If second argument is `stream index` 3rd argument should be the index of the stream.
 
 **merge**
 Merge audio/video streams to a single file.
+
+** currently working examples **
+
+    convert D:\movies simulate
+    convert D:\movies
+    convert D:\movies\file_name.mkv simulate
 
 For more actions and possible options check Stream-Converter PS script.
