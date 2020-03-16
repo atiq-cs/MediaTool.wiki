@@ -13,9 +13,9 @@ as mentioned in [design wiki](https://github.com/atiq-cs/MediaTool/wiki/Design-R
 It is possible to accidentally call the command on a dir containing large number of files. In most cases, this should be okay since the application sends files to recycle bin once they are processed instead of permanently deleting them. It is a matter of experiment, however, what happens if we delete files that have an accumulating size bigger than what's available for recycle bin. Logically, a pop up should show up asking to permanently delete. Just click "No" in that case if you want to undo them.
 
 **Simulate**
-If you want to simulate please add `--simulate` as last argument. Example,
+If we want to simulate we add `simulate` as last argument. For example,
 
-    MediaTool dirPath --simulate
+    MediaTool dirPath simulate
 
 ### First argument
 Assumed default action is `convert` which includes following workflow,
