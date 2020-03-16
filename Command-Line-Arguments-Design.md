@@ -40,5 +40,7 @@ Merge audio/video streams to a single file.
     convert D:\movies simulate
     convert D:\movies
     convert D:\movies\file_name.mkv simulate
+    update D:\ffmpeg
+    update D:\ffmpeg simulate
 
 For more actions and possible options check Stream-Converter PS script.
